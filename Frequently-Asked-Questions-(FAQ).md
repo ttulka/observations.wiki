@@ -11,6 +11,11 @@ On Mac:
 /Users/<user>/Library/Containers/com.ttulka.observations/Data/Library/Application Support/com.ttulka.observations/
 ```
 
+On Windows:
+```
+C:\Users\<user>\AppData\Roaming\Tomas Tulka (ttulka.com)\Student Observations\
+```
+
 On Linux (Ubuntu):
 ```
 /home/<user>/.local/share/observations/
