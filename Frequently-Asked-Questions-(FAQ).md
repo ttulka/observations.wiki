@@ -1,8 +1,17 @@
-TBD
+## How to run this app for the first time on my Mac?
 
-## Where can I find all stored data on my laptop?
+As there is no commercial company behind this software, you have to accept the unverified app once when run for the first time.
+
+Please follow the official instructions at https://support.apple.com/en-gb/guide/mac-help/mh40616/11.0/mac/11.0
+
+## Where on my laptop can I find all stored data?
+
+On Mac:
+```
+/Users/<user>/Library/Containers/com.ttulka.observations/Data/Library/Application Support/com.ttulka.observations/
+```
 
 On Linux (Ubuntu):
 ```
-/home/tomas/.local/share/observations/
+/home/<user>/.local/share/observations/
 ```
