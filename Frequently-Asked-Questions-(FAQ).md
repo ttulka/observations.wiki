@@ -6,14 +6,14 @@ Please follow the official instructions at https://support.apple.com/en-gb/guide
 
 ## Where on my laptop can I find all stored data?
 
-On Mac:
-```
-/Users/<user>/Library/Containers/com.ttulka.observations/Data/Library/Application Support/com.ttulka.observations/
-```
-
 On Windows:
 ```
 C:\Users\<user>\AppData\Roaming\Tomas Tulka (ttulka.com)\Student Observations\
+```
+
+On Mac:
+```
+/Users/<user>/Library/Containers/com.ttulka.observations/Data/Library/Application Support/com.ttulka.observations/
 ```
 
 On Linux (Ubuntu):
