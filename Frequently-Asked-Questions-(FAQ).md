@@ -1,6 +1,6 @@
 ## How to run this app for the first time on my Mac?
 
-As there is no commercial company behind this software, you have to accept the unverified app once when run for the first time.
+As there is no commercial company behind this software, you have to accept the app as unverified once when run for the first time.
 
 Please follow the official instructions at https://support.apple.com/en-gb/guide/mac-help/mh40616/11.0/mac/11.0
 
