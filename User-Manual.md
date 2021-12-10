@@ -1,3 +1,10 @@
+Learn more about:
+
+- [Categories](#categories-of-observations)
+- [Classes](#classes)
+- [Students](#students)
+- [Observations](#observations)
+
 ## Categories of Observations
 
 You can separate observations into categories. Those will be displayed as tabs when composing observations for a student.
