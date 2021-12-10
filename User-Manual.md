@@ -12,6 +12,8 @@ The order of particular categories can be changed by clicking on the **up** and 
 
 If a category is deleted, it will still be displayed by students where observations of that category were filled previously. A deleted category disappears from all other students.
 
+![Categories of observations](https://github.com/ttulka/observations/blob/main/docs/screenshots/categories.png)
+
 ## Classes
 
 Students are organized into classes. The list of classes is displayed on the main dashboard. 
@@ -24,6 +26,8 @@ You can **edit** the class information, **delete** the whole class, or **copy** 
 
 By clicking on a class from the list the students that belong to that class will be displayed.
 
+![List of classes](https://github.com/ttulka/observations/blob/main/docs/screenshots/classes.png)
+
 ## Students
 
 Every student belongs to just one class. When a student advances to a new class, he must be added to the system again (you can copy the whole class from the copy action in the list of classes). This ensures that _historical data of the student observations will be preserved_ in the system.
@@ -32,11 +36,13 @@ You can **add** a new student by clicking on the bottom-right button with the pl
 
 You can **edit** and **delete** a particular student from the context menu. Also, you can **print all** the student’s observations or **save them as a PDF file**.
 
+![List of students](https://github.com/ttulka/observations/blob/main/docs/screenshots/students.png)
+
 ## Observations
 
 By clicking on a student from the list the dialog to **compose** observations for that student opens. Here, you can write and edit student observations by the categories. You can also **print** an observation of the currently opened category by clicking the bottom-right print button.
 
 For formatting the text you can use the integrated rich text editor. 
 
-![Student Observations App](/docs/screenshots/observations.png)
+![Compose student observations](https://github.com/ttulka/observations/blob/main/docs/screenshots/observations.png)
 
